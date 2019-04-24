@@ -1,4 +1,3 @@
-## > GET function
 ```php 
 multilang::get($req, $return);
 ```
