@@ -1,1 +1,1 @@
-[![MBS](http://mberatsanli.com/mbs4github.png)](http://www.mberatsanli.com)
+&copy; 2019 - Melih Berat ŞANLI
